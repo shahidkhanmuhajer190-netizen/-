@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ps" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اذکار</title>
+<body style="text-align:center;font-size:24px;padding:16px">
+<p id="z"></p>
+<button id="t" style="width:140px;height:140px;border-radius:50%;font-size:32px">0</button>
+<p><button id="n" style="font-size:22px">راتلونکی</button></p>
+<script>
+var a=["سُبْحَانَ اللَّهِ وَبِحَمْدِهِ","أَسْتَغْفِرُ اللَّهَ","لَا إِلَهَ إِلَّا اللَّهُ","اللَّهُ أَكْبَرُ"],i=0,c=0;
+function s(){z.textContent=a[i];t.textContent=c}
+t.onclick=function(){c++;s()};
+n.onclick=function(){i=(i+1)%a.length;c=0;s()};
+s();
+</script>
+</body>
+</html>
